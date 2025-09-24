@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfLibraryDatagrid2", "WpfLibraryDatagrid2.csproj", "{94AE8DC8-AE41-1CCC-7F2F-057BB0EBEC71}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{94AE8DC8-AE41-1CCC-7F2F-057BB0EBEC71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94AE8DC8-AE41-1CCC-7F2F-057BB0EBEC71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94AE8DC8-AE41-1CCC-7F2F-057BB0EBEC71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94AE8DC8-AE41-1CCC-7F2F-057BB0EBEC71}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {42CDA6F8-7794-4A24-A64C-20753426F96B}
+	EndGlobalSection
+EndGlobal
